@@ -30,3 +30,9 @@ python -m venv .venv
 To reload the data from the CSV later, use the **Reset databases** button in the app.
 
 To stop the databases, run `docker compose down`. Add `-v` to also delete the stored data.
+
+## AI use
+
+Claude code was used as a coding assistant to complete this assignment
+
+
